@@ -67,7 +67,7 @@ The MA Process:
 
 1. Review and understand the enterprise mission, vision, and ConOps.
 2. Identify and define any gaps and opportunities related to future evolution of the strategy:
-a. Examine the current state to identify any problems or opportunities related to the objective achievement, including any deficiencies of the existing system.
+2.1. Examine the current state to identify any problems or opportunities related to the objective achievement, including any deficiencies of the existing system.
 b. Analyze the context of the actual political, economic, social, technological, environmental, and legal (PESTAL) factors, while studying sensitive factors such as cost and effectiveness, security and safety improvement, performance improvement or lack of existing systems, market opportunities, regulation changes, users' dissatisfaction, etc. External, internal, and SWOT analysis should be included as well. For the technological considerations, an appropriate [architecture framework](https://sebokwiki.org/wiki/Architecture_Framework_(glossary)) representation, such as the U.S. Department of Defense Architecture Framework (DoDAF) operations view (DoD 2010), the Zachman Framework (Rows 1 and 2) (Zachman 2008), and The Open Group Architecture Framework (TOGAF) Architecture Development Method (ADM) (The Open Group 2010) Phases A and B should be included within the concept definition when performing mission analysis and stakeholders needs and requirements.
 c. Define the mission, business, and/or operational problem or opportunity, as well as its context, and any key parameters, without focusing on a solution.
 3. Examine and evaluate the solution space:
