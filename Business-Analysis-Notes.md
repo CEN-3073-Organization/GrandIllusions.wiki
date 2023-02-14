@@ -50,6 +50,42 @@ Iteratively, most businesses re-evaluate their process according to their missio
 
 ![image](https://user-images.githubusercontent.com/73442351/218609869-e499c84f-fd3c-407b-80cd-1ab0bf0c2c55.png)
 
+As the process/strategy evolves, it is important to perform the supporting MA for each element of the enterprise to determine the ability to achieve future objectives.
+
+Similar to the earlier text, this analysis examines the current state of the enterprise's system to identify any problems or opportunities related to any goals that help define the problems. 
+
+This examination involves the external environment and interfaces in search of impacts and trends, as well as the internal enterprise to test its capabilities and valuable traits. 
+
+(Strength, Weakness, Opportunity, Threat)
+SWOT analysis may be performed when the problem is defined. Here the stakeholder needs are transformed into stakeholder requirements that define the solution.
+
+These requirements include the needs of the customer and the mission, the future state of core processes and capabilities of the enterprise, and the enablers to support performance of those processes and capabilities.
+
+At the end, MA is used again to examine the solution space. Potential solutions of all types are identified and tested to find the best solution.
+
+The MA Process:
+
+1. Review and understand the enterprise mission, vision, and ConOps.
+2. Identify and define any gaps and opportunities related to future evolution of the strategy:
+a. Examine the current state to identify any problems or opportunities related to the objective achievement, including any deficiencies of the existing system.
+b. Analyze the context of the actual political, economic, social, technological, environmental, and legal (PESTAL) factors, while studying sensitive factors such as cost and effectiveness, security and safety improvement, performance improvement or lack of existing systems, market opportunities, regulation changes, users' dissatisfaction, etc. External, internal, and SWOT analysis should be included as well. For the technological considerations, an appropriate [architecture framework](https://sebokwiki.org/wiki/Architecture_Framework_(glossary)) representation, such as the U.S. Department of Defense Architecture Framework (DoDAF) operations view (DoD 2010), the Zachman Framework (Rows 1 and 2) (Zachman 2008), and The Open Group Architecture Framework (TOGAF) Architecture Development Method (ADM) (The Open Group 2010) Phases A and B should be included within the concept definition when performing mission analysis and stakeholders needs and requirements.
+c. Define the mission, business, and/or operational problem or opportunity, as well as its context, and any key parameters, without focusing on a solution.
+3. Examine and evaluate the solution space:
+a. Identify the main stakeholders (customers, users, administrations, regulations, etc.).
+b. Identify high level operational modes or states, or potential use cases.
+c. Identify candidate solutions that span the potential solution space, from simple operational changes to various system developments or modifications.
+d. Identify existing systems, products, and services that may address the need for operational or functional modifications.
+e. Deduce what potential expected services may be needed. The SoI is a potential and not yet existing product, service or enterprise. Additionally, the solution could be an operational change or a change to an existing product or service.
+4. Perform appropriate modeling, simulation, and analytical techniques to understand the feasibility and value of the alternative candidate solutions. Model or simulate operational scenarios from these services and use cases, and enrich them through reviews with stakeholders and subject matter experts.
+5. Define basic operational concept or market strategy, and/or business models.
+a. From previous modeled operational scenarios and operational modes, deduce and express the usage of operational concepts, or technical concepts.
+b. Collect and enrich needs, expectations, scenarios, and constraints.
+c. Validate the mission of any potential SoI in the context of any proposed market strategy or business model.
+6. Evaluate the set of alternatives and select the best alternative.
+a. Perform a trade study of the alternatives to discriminate between the alternatives.
+7. Provide feedback on feasibility, market factors, and alternatives for use in completion of the enterprise strategy and further actions.
+8. Define preliminary deployment concept, preliminary support concept, and preliminary retirement concept.
+
 ## 29148-2018 6.2 Business or mission analysis process
 
 
