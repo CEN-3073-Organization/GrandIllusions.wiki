@@ -3,5 +3,72 @@
 
 # Reading Notes
 
+## SWEBOKwiki [Business or Mission AnalysisLinks to an external site.](https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
+System-of-interest (SOI) is understanding the socio-economic and technological context in which potential problems or opportunities reside.
+
+Mission analysis(MA) is a part of "Concept definition" activities, the set of systems engineering activities in which the problem space and the needs of the business or enterprise and stakeholders are closely examined. This usually happens before SOI is developed and may need review and revision through the SDLC. Concept Definition activities determine whether a businesses goals will be addressed by a new system, a change in the business' current system, a service, an operational change, etc. 
+
+This is where mission analysis activities and stakeholder needs and Requirements activities become important. MA's focus on identifying primary purposes of the solution (its "mission") whereas Stakeholder needs and Requ. identify what stakeholders desire in completing a mission. These two types of activities are performed over and over with each other in order to better understand the problem and possible solution.
+
+MA is sometimes referred to as market analysis or business analysis
+
+MA is the identification, characterization, and assessment of an operational problem or opportunity within an enterprise. MAs are used to define operational actions NOT hardware/software functions. The main outputs of MA are business or mission needs. These needs are then elaborated and formalized into Business or mission requirements.
+
+MA may need mathematical analysis, modeling, simulation, visualization, and other analytical tools to figure out needed missions and form a path to fulfill them and best support the stakeholder's needs.
+
+MA and the terms ConOps and OpsCon are broadly used in U.S. and UK defense and aerospace organizations to analyze and define how a system is intended to operate, as well as how the major operations or operational scenarios are intended to be performed.
+
+ANSI/AIAA G-043A-2012 (ANSI 2012) identifies that the terms ‘concept of operations’ and ‘operational concept’ are often used interchangeably but points out a difference exists because each has a separate purpose and is used to meet different ends. 
+
+The ConOps is at an organizational level, prepared by enterprise management and refined by business management:
+
+The ConOps informs the OpsCon, which is drafted by business management in the Mission Analysis activity and refined by stakeholders. 
+
+OpsCon has an operatioinal focus and should be supported by the development of other concepts, including a deployment, support, and retirement concept
+
+In order to determine appropriate technical solutions for evolving enterprise capabilities, systems engineering (SE) leaders interact with enterprise leaders and operations analysts to understand:
+
+the enterprise ConOps and future mission, business, and operational (MBO) objectives;
+the characterization of the operational concept and objectives (i.e., constraints, mission or operational scenarios, tasks, resources, risks, assumptions, and related missions or operations); and
+how specific missions or operations are currently conducted and what gaps exist in those areas.
+
+Then the SE leaders explore and choose from various possible solutions. This involves understanding both the problem space and the solution space.
+
+Analysis, modeling and simulation, and trade studies are used to choose alternative approaches to address the solution's needs.
+
+ConOps and OpsCon are also used in industrial sectors, such as aviation administrations and aeronautic transportation, health care systems, and space with adapted definitions and/or terms, such as operational concepts, usage concepts and/or technological concepts.
+
+Example: 
+“mission analysis” is the term used to describe the mathematical analysis of satellite orbits performed to determine how best to achieve the objectives of a space mission
+
+In the commercial sector, MA is usually used as market analysis. According to Wikipedia, market analysis is a process that:
+… studies the attractiveness and the dynamics of a special market within a special industry. It is part of the industry analysis and this in turn of the global environmental analysis. Through all these analyses, the chances, strengths, weaknesses, and risks of a company can be identified. Finally, with the help of a Strengths, Weaknesses, Opportunities, and Threats (SWOT) analysis, adequate business strategies of a company will be defined. The market analysis is also known as a documented investigation of a market that is used to inform a firm's planning activities, particularly around decisions of inventory, purchase, work force expansion/contraction, facility expansion, purchases of capital equipment, promotional activities, and many other aspects of a company. (Wikipedia Contributors, 2012)…
+
+Wherever Mission Analysis activities are used, it is based on fundamental concepts, such as the operational mode (state of the system), scenario (of actions), the enterprise level ConOps and the system level operational concepts, functions, etc.
+
+Iteratively, most businesses re-evaluate their process according to their mission, vision, and positioning to accomplish their goals.
+
+![image](https://user-images.githubusercontent.com/73442351/218609869-e499c84f-fd3c-407b-80cd-1ab0bf0c2c55.png)
+
+## 29148-2018 6.2 Business or mission analysis process
+
+
+## 29148-2018 8.2.2 BRS example outline
+
+
+## 29148-2018 9.3 Business requirements specification (BRS) content
+
+
+## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst  Links to an external site.(through step 4)
+
+
+## [Research / Information LiteracyLinks to an external site.](https://sites.google.com/site/profvanselow/success/research)
+
+
+## "Software Requirements" Weigers book Ch. 4 The business analyst
+
+
+## "Software Requirements" Weigers book Ch. 5 Establishing the business requirements
+
 
 # My Business Analysis
