@@ -67,24 +67,53 @@ The MA Process:
 
 1. Review and understand the enterprise mission, vision, and ConOps.
 2. Identify and define any gaps and opportunities related to future evolution of the strategy:
-2.1. Examine the current state to identify any problems or opportunities related to the objective achievement, including any deficiencies of the existing system.
-b. Analyze the context of the actual political, economic, social, technological, environmental, and legal (PESTAL) factors, while studying sensitive factors such as cost and effectiveness, security and safety improvement, performance improvement or lack of existing systems, market opportunities, regulation changes, users' dissatisfaction, etc. External, internal, and SWOT analysis should be included as well. For the technological considerations, an appropriate [architecture framework](https://sebokwiki.org/wiki/Architecture_Framework_(glossary)) representation, such as the U.S. Department of Defense Architecture Framework (DoDAF) operations view (DoD 2010), the Zachman Framework (Rows 1 and 2) (Zachman 2008), and The Open Group Architecture Framework (TOGAF) Architecture Development Method (ADM) (The Open Group 2010) Phases A and B should be included within the concept definition when performing mission analysis and stakeholders needs and requirements.
-c. Define the mission, business, and/or operational problem or opportunity, as well as its context, and any key parameters, without focusing on a solution.
+A. Examine the current state to identify any problems or opportunities related to the objective achievement, including any deficiencies of the existing system.
+B. Analyze the context of the actual political, economic, social, technological, environmental, and legal (PESTAL) factors, while studying sensitive factors such as cost and effectiveness, security and safety improvement, performance improvement or lack of existing systems, market opportunities, regulation changes, users' dissatisfaction, etc. External, internal, and SWOT analysis should be included as well. For the technological considerations, an appropriate [architecture framework](https://sebokwiki.org/wiki/Architecture_Framework_(glossary)) representation, such as the U.S. Department of Defense Architecture Framework (DoDAF) operations view (DoD 2010), the Zachman Framework (Rows 1 and 2) (Zachman 2008), and The Open Group Architecture Framework (TOGAF) Architecture Development Method (ADM) (The Open Group 2010) Phases A and B should be included within the concept definition when performing mission analysis and stakeholders needs and requirements.
+C. Define the mission, business, and/or operational problem or opportunity, as well as its context, and any key parameters, without focusing on a solution.
 3. Examine and evaluate the solution space:
-a. Identify the main stakeholders (customers, users, administrations, regulations, etc.).
-b. Identify high level operational modes or states, or potential use cases.
-c. Identify candidate solutions that span the potential solution space, from simple operational changes to various system developments or modifications.
-d. Identify existing systems, products, and services that may address the need for operational or functional modifications.
-e. Deduce what potential expected services may be needed. The SoI is a potential and not yet existing product, service or enterprise. Additionally, the solution could be an operational change or a change to an existing product or service.
+A. Identify the main stakeholders (customers, users, administrations, regulations, etc.).
+B. Identify high level operational modes or states, or potential use cases.
+C. Identify candidate solutions that span the potential solution space, from simple operational changes to various system developments or modifications.
+D. Identify existing systems, products, and services that may address the need for operational or functional modifications.
+E. Deduce what potential expected services may be needed. The SoI is a potential and not yet existing product, service or enterprise. Additionally, the solution could be an operational change or a change to an existing product or service.
 4. Perform appropriate modeling, simulation, and analytical techniques to understand the feasibility and value of the alternative candidate solutions. Model or simulate operational scenarios from these services and use cases, and enrich them through reviews with stakeholders and subject matter experts.
 5. Define basic operational concept or market strategy, and/or business models.
-a. From previous modeled operational scenarios and operational modes, deduce and express the usage of operational concepts, or technical concepts.
-b. Collect and enrich needs, expectations, scenarios, and constraints.
-c. Validate the mission of any potential SoI in the context of any proposed market strategy or business model.
+A. From previous modeled operational scenarios and operational modes, deduce and express the usage of operational concepts, or technical concepts.
+B. Collect and enrich needs, expectations, scenarios, and constraints.
+C. Validate the mission of any potential SoI in the context of any proposed market strategy or business model.
 6. Evaluate the set of alternatives and select the best alternative.
-a. Perform a trade study of the alternatives to discriminate between the alternatives.
+A. Perform a trade study of the alternatives to discriminate between the alternatives.
 7. Provide feedback on feasibility, market factors, and alternatives for use in completion of the enterprise strategy and further actions.
 8. Define preliminary deployment concept, preliminary support concept, and preliminary retirement concept.
+
+This process may create several artifacts, such as:
+
+* recommendations for revisions to the enterprise ConOps;
+* preliminary operational concept document or inputs;
+* mission analysis and definition reports (perhaps with recommendations for revisions of the mission);
+* a set of business needs;
+* preliminary life-cycle concepts (preliminary operational concept, preliminary deployment concept, preliminary support concept, and preliminary retirement concept;
+* [system analysis](https://sebokwiki.org/wiki/System_Analysis) artifacts (e.g., use case diagrams, context diagrams, sequence/activity diagrams, functional flow block diagrams);
+* trade study results (alternatives analysis);
+* market study/analysis reports; and
+* a set of business (or mission) requirements (often captured in a business requirement specification).
+
+MA uses several techniques, such as:
+
+* use case analysis;
+* operational analysis;
+* functional analysis;
+* technical documentation review;
+* trade studies;
+* modeling;
+* simulation;
+* prototyping;
+* workshops, interviews, and questionnaires;
+* market competitive assessments;
+* benchmarking; and
+* organizational analysis techniques (e.g., strengths, weaknesses, opportunities, threats (SWOT analysis), and product portfolios).
+
+![TablePitfall](https://user-images.githubusercontent.com/73442351/218634127-26301312-fd63-465a-840f-8efa2bbaa674.PNG)
 
 ## 29148-2018 6.2 Business or mission analysis process
 
