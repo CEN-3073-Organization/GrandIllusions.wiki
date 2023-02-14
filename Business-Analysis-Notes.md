@@ -120,18 +120,107 @@ MA uses several techniques, such as:
 The purpose of the Business or Mission Analysis process is to define the business or mission problem or opportunity, characterize the solution space, and determine potential solution classes that could address a problem or take advantage of an opportunity
 
 Results of successful use of the Business or Mission Analysis process:
-a) The problem or opportunity space is defined.
-b) The solution space is characterized.
-c) Preliminary operational concepts and other concepts in the life cycle stages are defined.
-d) Candidate alternative solution classes are identified and analyzed.
-e) The preferred candidate alternative solution class(es) are selected.
-f) Any enabling systems or services needed for business or mission analysis are available.
-g) Traceability of business or mission problems and opportunities and the preferred alternative solution classes is established.
+1. The problem or opportunity space is defined.
+2. The solution space is characterized.
+3. Preliminary operational concepts and other concepts in the life cycle stages are defined.
+4. Candidate alternative solution classes are identified and analyzed.
+5. The preferred candidate alternative solution classes are selected.
+6. Any enabling systems or services needed for business or mission analysis are available.
+7. Traceability of business or mission problems and opportunities and the preferred alternative solution classes is established.
+
+Preparation for Business or Mission Analysis
+This activity consists of the following tasks:
+* Review identified problems and opportunities in the organization strategy with respect to desired organization goals or objectives.
+* Define the business or mission analysis strategy.
+* Identify and plan for the necessary enabling systems or services needed to support business or mission analysis.
+* Obtain or acquire access to the enabling systems or services to be used.
+
+Define the problem or opportunity space
+This activity consists of the following tasks:
+* Analyze the problems and opportunities in the context of relevant trade-space factors.
+* Analyze customer complaints, problems and opportunities in the context of relevant trade-space factors.
+* Define the mission, business, or operational problem or opportunity.
+
+Characterize the solution space
+This activity consists of the following tasks:
+* Define preliminary operational concepts and other concepts in life cycle stages.
+* Identify candidate alternative solution classes that span the potential solution space
+
+Evaluate alternative solution classes
+This activity consists of the following tasks:
+* Assess each alternative solution class.
+* Select the preferred alternative solution class(es).
+
+Manage the Business or Mission Analysis
+This activity consists of the following tasks:
+* Maintain traceability of business or mission analysis.
+* Provide key [artifacts and] information items that have been selected for baselines.
 
 ## 29148-2018 8.2.2 BRS example outline
+The specific requirements clause of the BRS should be organized such that a consensus of the stakeholders agrees that the organization method aids understanding of the requirements. There is no specific optimal organization for all projects
 
+![IEEE 8 2 2 Table](https://user-images.githubusercontent.com/73442351/218639205-95076eb8-4035-4eef-99ed-57b22335647e.PNG)
 
 ## 29148-2018 9.3 Business requirements specification (BRS) content
+
+BRS overview
+This section will cover the content of the Business Requirements Specification (BRS). The project should produce the following info in accordance with the project's policies with respect to the business requirements specification. Organization of this content such as the order and section structure may be chosen in accordance with the project's information management policies
+
+Business purpose
+Describe at the organization level the reason and background for which the organization is aiming for new business or changes in the current business in order to fit a new management environment. This should describe how the the requested system will contribute to achieving business objectives.
+
+Business scope
+Define the business domain under consideration by:
+1. identifying the business domain by name;
+2. defining the range of business activities included in the business domain concerned. The scope can be defined in terms of divisions in the organization and external entities that relate directly to the business activities, or functions to be performed by the business activities. It is helpful to show environmental entities that are outside of the scope;
+3. describing the scope of the system being developed or changed. The description includes assumptions on which business activities are supported by the system.
+
+Business overview
+Describe major internal divisions and external entities of the business domain concerned and how they are related to each other. A diagrammatic description (diagram/model) is recommended
+
+Major Stakeholders
+
+
+Business environment
+
+
+Mission, goals, and objectives
+
+
+Business model
+
+
+Information environment
+
+
+Business processes
+
+
+Business operational policies and rules
+
+
+Business operational constraints
+
+
+Business operational modes
+
+
+Business operational quality
+
+
+Business structure
+
+
+High-level operational concept
+
+
+High-level operational scenarios
+
+
+Other high-level life-cycle concepts
+
+
+Project constraints
 
 
 ## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst  Links to an external site.(through step 4)
