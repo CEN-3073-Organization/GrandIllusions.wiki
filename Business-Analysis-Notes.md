@@ -117,6 +117,16 @@ MA uses several techniques, such as:
 
 ## 29148-2018 6.2 Business or mission analysis process
 
+The purpose of the Business or Mission Analysis process is to define the business or mission problem or opportunity, characterize the solution space, and determine potential solution classes that could address a problem or take advantage of an opportunity
+
+Results of successful use of the Business or Mission Analysis process:
+a) The problem or opportunity space is defined.
+b) The solution space is characterized.
+c) Preliminary operational concepts and other concepts in the life cycle stages are defined.
+d) Candidate alternative solution classes are identified and analyzed.
+e) The preferred candidate alternative solution class(es) are selected.
+f) Any enabling systems or services needed for business or mission analysis are available.
+g) Traceability of business or mission problems and opportunities and the preferred alternative solution classes is established.
 
 ## 29148-2018 8.2.2 BRS example outline
 
