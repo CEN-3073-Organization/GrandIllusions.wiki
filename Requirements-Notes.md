@@ -1,24 +1,26 @@
 # General Requirement Statement Notes
 
-## Product and Process Requirements
+## Product and Process Requirements (SWEBOK 1.2)
 
-## Functional and Nonfunctional Requirements
 
-## Requirements Construct
+## Functional and Nonfunctional Requirements (SWEBOK 1.3)
 
-## Characteristics of individual requirements
+## Requirements Construct (29148-2018 5.2.4)
 
-## Requirements language criteria
+## Characteristics of individual requirements (29148-2018 5.2.5)
 
-## Requirements attributes
+## Requirements language criteria (29148-2018 5.2.7)
 
-# Add a heading 1 named Sample Requirement Statement
+## Requirements attributes (29148-2018 5.2.8)
 
-## heading 2 named Characteristics of this individual requirement
 
-## heading 2 named Requirements language criteria
+# Sample Requirement Statement
 
-## heading 2 named Requirements attributes
+## Characteristics of this individual requirement (29148-2018 5.2.5)
+
+## Requirements language criteria (29148-2018 5.2.7)
+
+## Requirements attributes (29148-2018 5.2.8)
 
 Identification:
 
