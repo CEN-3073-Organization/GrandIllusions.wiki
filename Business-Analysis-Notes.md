@@ -268,13 +268,13 @@ Aspects
 
 * Collect
 
-* > Think about the information and resources needed to help find a solution before researching.
+> Think about the information and resources needed to help find a solution before researching.
 
-* > Collect information from different sources (such as books, articles, and websites).
+> Collect information from different sources (such as books, articles, and websites).
 
-* > Keep hypothesis in mind while collecting.
+> Keep hypothesis in mind while collecting.
 
-* > Keep track of where all information comes from.
+> Keep track of where all information comes from.
 
 * Identify
 
