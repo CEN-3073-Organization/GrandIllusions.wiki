@@ -217,11 +217,86 @@ Describe major internal divisions and external entities of the business domain c
 * Project constraints: Describe constraints to performing the project within cost and schedule.
 
 
-## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst  Links to an external site.(through step 4)
+## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst (through step 4)
 
+Step 1 - Get Oriented:
 
-## [Research / Information LiteracyLinks to an external site.](https://sites.google.com/site/profvanselow/success/research)
+Your key responsibilities in this step include:
 
+* Clarifying your role as the business analyst so that you are sure to create deliverables that meet stakeholder needs. (To better understand the BA role, be sure to check out our free workshop – [Quick Start to Success as a Business Analyst](https://www.bridging-the-gap.com/quick-w/).)
+* Determining the primary stakeholders to engage in defining the project’s business objectives and scope, as well as any subject matter experts, to be consulted early in the project.
+* Understanding the project history so that you don’t inadvertently repeat work that’s already been done or rehash previously made decisions.
+* Understanding the existing systems and business processes so you have a reasonably clear picture of the current state that needs to change.
+
+Step 2 - Discover the Primary Business Objectives:
+
+Focus on understanding and agreeing on the business needs first.
+
+Your key responsibilities in this step include:
+
+* Discovering expectations from your primary stakeholders – essentially discovering the “why” behind the project. (Our BA Essentials Master Class covers 7 different business analysis techniques that can be used as part of this discovery.)
+* Reconciling conflicting expectations so that the business community begins the project with a shared understanding of the business objectives and are not unique to one person’s perspective.
+* Ensuring the business objectives are clear and actionable to provide the project team with momentum and context while defining scope and, later on, the detailed requirements.
+
+Step 3 - Define Scope:
+
+Your key responsibilities in this step include:
+
+* Defining a solution approach to determine the nature and extent of technology and business process changes to be made as part of implementing the solution to the primary business objectives.
+* Drafting a scope statement and reviewing it with your key business and technology stakeholders until they are prepared to sign-off or buy-in to the document.
+* Confirming the business case to ensure that it still makes sense for your organization to invest in the project.
+
+Step 4 -  Formulate Your Business Analysis Plan:
+
+Your key responsibilities in this step include:
+
+* Choosing the most appropriate types of business analysis deliverables, given the project scope, project methodology, and other key aspects of the project context.
+* Defining the specific list of business analysis deliverables that will completely cover the scope of the project and identifying the stakeholders who will be part of the creation and validation of each deliverable.
+* Identifying the timelines for completing the business analysis deliverables.
+
+## [Research / Information Literacy Links to an external site.](https://sites.google.com/site/profvanselow/success/research)
+
+Quoted from Prof. Vanselow's Website:
+
+CRI Skill: Research
+
+Description  
+
+Identifying and collecting credible, reliable information from many sources
+
+Aspects
+
+* Collect
+
+* > Think about the information and resources needed to help find a solution before researching.
+
+* > Collect information from different sources (such as books, articles, and websites).
+
+* > Keep hypothesis in mind while collecting.
+
+* > Keep track of where all information comes from.
+
+* Identify
+
+When information is needed, know where to find different kinds of information.
+
+Use the Internet to find information and evidence for research (e.g. scholarly articles).
+
+Evaluate credibility.
+
+Separate fact from fiction.
+
+Use the library for research.
+
+Action Steps
+
+* Explore library resources with an expert 
+
+* Learn about academic databases and how to use them 
+
+* Get help from the school's writing center to learn how to find and collect information 
+
+* For research assignments, gather information from multiple credible resources that support different views
 
 ## "Software Requirements" Weigers book Ch. 4 The business analyst
 
