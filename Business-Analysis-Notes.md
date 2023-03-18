@@ -178,49 +178,43 @@ Define the business domain under consideration by:
 Business overview
 Describe major internal divisions and external entities of the business domain concerned and how they are related to each other. A diagrammatic description (diagram/model) is recommended
 
-Major Stakeholders
+* Major Stakeholders: List all stakeholders and how they will influence the project and business.
 
+* Business environment: Define internal and external factors of the business that may affect the product.
 
-Business environment
+* Mission, goals, and objectives: Describe what should be achieved through the development of this project.
 
+* Business model: Describe methods where the business goals should be achieved. This should include methods where the product is involved.
 
-Mission, goals, and objectives
+* Information environment: 
+1. project portfolio – when multiple system projects are running or planned to pursue the same business goal, the priority, relative positioning and possible constraints come from the portfolio management strategy.
+2. long term system plan – when common system infrastructure or architecture has been decided or planned, it should be described as constraints on possible design decisions.
+3. database configuration – an organization level database configuration plan and possible constraints on availability and accessibility of organization global data should be specified.
 
+* Business processes: Provide description of the procedures of business activities and possible system interfaces within the processes. This info shows how the product supports business processes.
 
-Business model
+* Business operational policies and rules: The propositions may be conditions to start, branch and terminate the sequence of the business activities in the business processes. 
 
+* Business operational constraints: Conditions that should be placed on business operations. Restraints like "the process should be completed within a day of the event trigger".
 
-Information environment
+* Business operational modes: Describe methods to conduct the business operation in an unsteady state. like when the process is extremely busy.
 
+* Business operational quality: Define the level of quality required for a process.
 
-Business processes
+* Business structure: Identify and describe the structures in the business relevant to the system, such as organizational structure (divisions and departments), role and responsibility structures, geographic structures and resource sharing structures.
 
+* High-level operational concept: Describe the proposed system in a high-level manner.
+1. operational policies and constraints;
+2. description of the proposed system;
+3. modes of system operation;
+4. user classes and other involved personnel; and
+5. support environment.
 
-Business operational policies and rules
+* High-level operational scenarios: Describe how users/operators/maintainers will interact with the system in unique situations. These situations should be identified and individually labeled.
 
+* Other high-level life-cycle concepts: Describe how the system of interest is to be acquired, deployed, supported and retired.
 
-Business operational constraints
-
-
-Business operational modes
-
-
-Business operational quality
-
-
-Business structure
-
-
-High-level operational concept
-
-
-High-level operational scenarios
-
-
-Other high-level life-cycle concepts
-
-
-Project constraints
+* Project constraints: Describe constraints to performing the project within cost and schedule.
 
 
 ## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst  Links to an external site.(through step 4)
